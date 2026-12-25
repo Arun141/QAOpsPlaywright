@@ -1,11 +1,7 @@
 // @ts-check
 import { defineConfig, devices } from '@playwright/test';
 
-
-/**
- * @see https://playwright.dev/docs/test-configuration
- */
-export default defineConfig({
+const config = {
   testDir: './tests',
   testMatch: '**/*.spec.js',
   retries: 0,
@@ -25,5 +21,6 @@ export default defineConfig({
     headless : false
   },
 
-});
+};
 
+module.exports = config;
