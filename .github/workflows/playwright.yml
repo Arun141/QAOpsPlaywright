@@ -9,8 +9,8 @@ jobs:
     timeout-minutes: 60
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
-    - uses: actions/setup-node@v4
+    - uses: actions/checkout@v5
+    - uses: actions/setup-node@v5
       with:
         node-version: lts/*
     - name: Install dependencies
@@ -19,7 +19,7 @@ jobs:
     - name: Azure Login
       uses: azure/login@v2
       with:
-        creds: ${ {secrets.AZURE_CREDENTIALS} }
+        creds: ${{ secrets.AZURE_CREDENTIALS }}
     - name: Run Playwright tests
       env:
          PLAYWRIGHT_SERVICE_URL: ${{ vars.PLAYWRIGHT_SERVICE_URL }}
