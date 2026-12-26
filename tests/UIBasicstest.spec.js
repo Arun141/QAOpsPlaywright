@@ -44,7 +44,7 @@ test("@Web UI Controls", async ({page})=>{
     
 });
 
-test.only('Child windows handle', async ({browser}) =>{
+test('Child windows handle', async ({browser}) =>{
     const context = await browser.newContext();
     const page = await context.newPage();
     await page.goto("https://rahulshettyacademy.com/loginpagePractise/");
