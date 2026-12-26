@@ -18,7 +18,7 @@ const config = {
     browserName: 'chromium',
     screenshot : 'on',
     trace : 'on',
-    headless : false
+    headless : true
   },
 
 };
